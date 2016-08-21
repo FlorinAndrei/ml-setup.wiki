@@ -17,3 +17,7 @@ cd /etc/grub.d
 mv 30_os-prober 07_os-prober
 update-grub
 ```
+
+3. time
+
+`sed -i 's/UTC=yes/UTC=no/' /etc/default/rcS`
