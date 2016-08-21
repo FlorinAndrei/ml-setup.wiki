@@ -9,15 +9,15 @@ To add:
 
 Install OS:
 
-1. visudo
+## visudo
 
-2. Grub
+## Grub
 ```
 cd /etc/grub.d
 mv 30_os-prober 07_os-prober
 update-grub
 ```
 
-3. time
+## time
 
 `sed -i 's/UTC=yes/UTC=no/' /etc/default/rcS`
