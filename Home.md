@@ -21,3 +21,15 @@ update-grub
 ## time
 
 `sed -i 's/UTC=yes/UTC=no/' /etc/default/rcS`
+
+# installing CUDA
+
+switch to text mode
+
+stop lightdm
+
+nvidia-smi -p 0
+
+kill nvidia-persistenced
+
+rmmod nvidia ...
