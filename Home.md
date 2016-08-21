@@ -26,7 +26,7 @@ update-grub
 
 ## stuff
 
-apt-get install vim git ntp htop mc
+`apt-get install vim git ntp htop mc`
 
 # installing CUDA
 
