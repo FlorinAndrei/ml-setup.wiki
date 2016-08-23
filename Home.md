@@ -12,6 +12,7 @@ To add:
 - rpy2
 - https://github.com/blaze/blaze
 - https://github.com/dask/dask
+- ipywidgets
 
 Install OS:
 
