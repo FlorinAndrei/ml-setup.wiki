@@ -6,6 +6,12 @@ To add:
 - matplotlib
 - numpy
 - scipy
+- ggplot
+- jupyter
+- https://github.com/bokeh/bokeh
+- rpy2
+- https://github.com/blaze/blaze
+- https://github.com/dask/dask
 
 Install OS:
 
