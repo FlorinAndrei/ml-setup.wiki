@@ -16,6 +16,12 @@ To add:
 
 Install OS:
 
+## stuff
+
+```
+apt-get install openssh-server
+```
+
 ## visudo
 
 username    ALL=(ALL:ALL) NOPASSWD:ALL
