@@ -38,6 +38,8 @@ update-grub
 ```
 git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
+git config --global credential.helper cache
+git config --global credential.helper 'cache --timeout=3600'
 ```
 
 # installing CUDA
