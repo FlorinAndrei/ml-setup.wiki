@@ -13,6 +13,8 @@ To add:
 - https://github.com/blaze/blaze
 - https://github.com/dask/dask
 - ipywidgets
+- java8
+- bazel
 
 Install OS:
 
