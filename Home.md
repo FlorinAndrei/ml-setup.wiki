@@ -35,6 +35,11 @@ update-grub
 
 `apt-get install vim git ntp htop mc`
 
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
+
 # installing CUDA
 
 switch to text mode
