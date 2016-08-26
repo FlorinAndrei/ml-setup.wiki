@@ -4,8 +4,6 @@ To add:
 - pandas
 - seaborn
 - matplotlib
-- numpy
-- scipy
 - ggplot
 - jupyter
 - https://github.com/bokeh/bokeh
@@ -13,8 +11,7 @@ To add:
 - https://github.com/blaze/blaze
 - https://github.com/dask/dask
 - ipywidgets
-- java8
-- bazel
+
 
 Install OS:
 
