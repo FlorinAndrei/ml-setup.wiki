@@ -3,7 +3,6 @@ To add:
 - lua
 - pandas
 - seaborn
-- matplotlib
 - ggplot
 - jupyter
 - https://github.com/bokeh/bokeh
@@ -11,6 +10,12 @@ To add:
 - https://github.com/blaze/blaze
 - https://github.com/dask/dask
 - ipywidgets
+- keras
+  - pyyaml
+  - theano
+  - tensorflow
+  - numpy
+  - scipy
 
 
 Install OS:
