@@ -16,6 +16,7 @@ To add:
   - tensorflow
   - numpy
   - scipy
+  - h5py
 
 
 Install OS:
