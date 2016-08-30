@@ -10,13 +10,6 @@ To add:
 - https://github.com/blaze/blaze
 - https://github.com/dask/dask
 - ipywidgets
-- keras
-  - pyyaml
-  - theano
-  - tensorflow
-  - numpy
-  - scipy
-  - h5py
 
 
 Install OS:
