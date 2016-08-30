@@ -1,6 +1,5 @@
 To add:
 
-- lua
 - pandas
 - seaborn
 - ggplot
