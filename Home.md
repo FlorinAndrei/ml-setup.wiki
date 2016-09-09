@@ -61,6 +61,9 @@ rmmod nvidia ...
 # Compile TF
 
 ```
+git clone https://github.com/tensorflow/tensorflow.git -b r0.10
+cd tensorflow
+
 export PYTHON_BIN_PATH=/usr/bin/python
 export TF_NEED_GCP=0
 export TF_NEED_CUDA=1
