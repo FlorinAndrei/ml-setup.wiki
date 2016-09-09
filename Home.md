@@ -71,4 +71,6 @@ export TF_CUDNN_VERSION=5
 export CUDNN_INSTALL_PATH=/usr/local/cuda
 export TF_CUDA_COMPUTE_CAPABILITIES=6.1
 ./configure
+
+bazel build -c opt //tensorflow/tools/pip_package:build_pip_package
 ```
