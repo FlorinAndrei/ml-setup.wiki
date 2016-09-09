@@ -56,3 +56,19 @@ nvidia-smi -p 0
 kill nvidia-persistenced
 
 rmmod nvidia ...
+
+
+# Compile TF
+
+```
+export PYTHON_BIN_PATH=/usr/bin/python
+export TF_NEED_GCP=0
+export TF_NEED_CUDA=1
+export GCC_HOST_COMPILER_PATH=/usr/bin/gcc
+export TF_CUDA_VERSION=8.0
+export CUDA_TOOLKIT_PATH=/usr/local/cuda
+export TF_CUDNN_VERSION=5
+export CUDNN_INSTALL_PATH=/usr/local/cuda
+export TF_CUDA_COMPUTE_CAPABILITIES=6.1
+./configure
+```
