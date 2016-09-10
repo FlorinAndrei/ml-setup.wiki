@@ -34,6 +34,8 @@ update-grub
 
 `sed -i 's/UTC=yes/UTC=no/' /etc/default/rcS`
 
+`timedatectl set-local-rtc 1`
+
 ## stuff
 
 `apt-get install vim git ntp htop mc`
